@@ -1,0 +1,62 @@
+/* General page styling */
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  color: #222;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Header section */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 36px;
+  margin-bottom: 5px;
+}
+
+.tagline {
+  font-size: 18px;
+  color: #555;
+}
+
+/* Intro and Preferences */
+section {
+  margin-bottom: 25px;
+}
+
+section h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+/* Movie list layout */
+.movies-list {
+  display: grid;
+  gap: 20px;
+  margin: 30px 0;
+}
+
+/* Movie card styling */
+.movie-card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.movie-card h2 {
+  margin: 0 0 8px 0;
+}
+
+.movie-card p {
+  margin: 5px 0;
+}
